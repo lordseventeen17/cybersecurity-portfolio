@@ -1,20 +1,20 @@
-# Cybersecurity Portfolio 🛡️
+<h1 style="color: #4169E1;">Cybersecurity Portfolio 🛡️</h1>
 
-### Desmond R. Whitlock
+<h3 style="color: #C41E3A;">Desmond R. Whitlock</h3>
 
 ![GitHub](https://img.shields.io/badge/GitHub-lordseventeen17-C41E3A?style=for-the-badge&logo=github&logoColor=white)
 ![Google Cybersecurity](https://img.shields.io/badge/Google_Cybersecurity-Certificate-4169E1?style=for-the-badge&logo=google&logoColor=white)
 ![NIST CSF](https://img.shields.io/badge/NIST_CSF-Applied-C41E3A?style=for-the-badge)
 ![Incident Response](https://img.shields.io/badge/Incident_Response-NIST_CSF-4169E1?style=for-the-badge)
 
-**Focus Areas:** Network Security • Incident Response • Risk Management • Security Frameworks  
-**Last Updated:** December 2026
+<p style="color: #4169E1;"><strong>Focus Areas:</strong> Network Security • Incident Response • Risk Management • Security Frameworks</p>
+<p style="color: #C41E3A;"><strong>Last Updated:</strong> December 2026</p>
 
 ---
 
-## 🎓 Certifications
+## <span style="color: #4169E1;">🎓 Certifications</span>
 
-### Google Cybersecurity Certificate – Foundations of Cybersecurity
+### <span style="color: #C41E3A;">Google Cybersecurity Certificate – Foundations of Cybersecurity</span>
 | | |
 |---|---|
 | **Issued** | September 30, 2026 |
@@ -24,7 +24,7 @@
 
 > Introductory course covering core cybersecurity concepts, the CIA triad, security frameworks (including NIST CSF), common threats, and foundational security principles.
 
-### Google Cybersecurity Certificate – Play It Safe: Manage Security Risks
+### <span style="color: #4169E1;">Google Cybersecurity Certificate – Play It Safe: Manage Security Risks</span>
 | | |
 |---|---|
 | **Issued** | October 20, 2026 |
@@ -36,7 +36,7 @@
 
 ---
 
-## 🚨 Portfolio Project 1: ICMP Flood DoS Incident Response
+## <span style="color: #C41E3A;">🚨 Portfolio Project 1: ICMP Flood DoS Incident Response</span>
 
 | | |
 |---|---|
@@ -69,7 +69,7 @@ Volumetric DoS attack via an ICMP echo-request flood entered through an unconfig
 
 ---
 
-## 🔌 Portfolio Project 2: Network Protocols & Common Attacks
+## <span style="color: #4169E1;">🔌 Portfolio Project 2: Network Protocols & Common Attacks</span>
 
 Quick reference demonstrating knowledge of protocols, attack vectors, and defenses.
 
@@ -103,7 +103,7 @@ Quick reference demonstrating knowledge of protocols, attack vectors, and defens
 
 ---
 
-## Summary
+## <span style="color: #C41E3A;">Summary</span>
 
 This portfolio demonstrates practical application of cybersecurity fundamentals through:
 - Completed Google Cybersecurity Certificate courses
