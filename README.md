@@ -2,9 +2,10 @@
 
 ### Desmond R. Whitlock
 
-![GitHub](https://img.shields.io/badge/GitHub-lordseventeen17-181717?style=for-the-badge&logo=github)
-![Google Cybersecurity](https://img.shields.io/badge/Google_Cybersecurity-Certificate-4285F4?style=for-the-badge&logo=google)
-![NIST CSF](https://img.shields.io/badge/NIST_CSF-Applied-00599C?style=for-the-badge)
+![GitHub](https://img.shields.io/badge/GitHub-lordseventeen17-C41E3A?style=for-the-badge&logo=github&logoColor=white)
+![Google Cybersecurity](https://img.shields.io/badge/Google_Cybersecurity-Certificate-4169E1?style=for-the-badge&logo=google&logoColor=white)
+![NIST CSF](https://img.shields.io/badge/NIST_CSF-Applied-C41E3A?style=for-the-badge)
+![Incident Response](https://img.shields.io/badge/Incident_Response-NIST_CSF-4169E1?style=for-the-badge)
 
 **Focus Areas:** Network Security • Incident Response • Risk Management • Security Frameworks  
 **Last Updated:** December 2026
