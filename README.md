@@ -1,94 +1,112 @@
-# Cybersecurity Portfolio – Desmond R. Whitlock
+# Cybersecurity Portfolio 🛡️
 
-**Focus Areas:** Network Security, Incident Response, Risk Management, Security Frameworks  
-**Last Updated:** December 16, 2026
+### Desmond R. Whitlock
+
+![GitHub](https://img.shields.io/badge/GitHub-lordseventeen17-181717?style=for-the-badge&logo=github)
+![Google Cybersecurity](https://img.shields.io/badge/Google_Cybersecurity-Certificate-4285F4?style=for-the-badge&logo=google)
+![NIST CSF](https://img.shields.io/badge/NIST_CSF-Applied-00599C?style=for-the-badge)
+
+**Focus Areas:** Network Security • Incident Response • Risk Management • Security Frameworks  
+**Last Updated:** December 2026
 
 ---
 
-## Certifications
+## 🎓 Certifications
 
 ### Google Cybersecurity Certificate – Foundations of Cybersecurity
-- **Issued:** September 30, 2026  
-- **Issuer:** Google (via Coursera)  
-- **Credential ID:** 22W5X585970D  
-- **Verify:** [https://coursera.org/verify/22W5X585970D](https://coursera.org/verify/22W5X585970D)  
-- **Description:** Introductory course covering core cybersecurity concepts, the CIA triad, security frameworks (including NIST CSF), common threats, and foundational security principles.
+| | |
+|---|---|
+| **Issued** | September 30, 2026 |
+| **Issuer** | Google (via Coursera) |
+| **Credential ID** | `22W5X585970D` |
+| **Verify** | [View Certificate](https://coursera.org/verify/22W5X585970D) |
+
+> Introductory course covering core cybersecurity concepts, the CIA triad, security frameworks (including NIST CSF), common threats, and foundational security principles.
 
 ### Google Cybersecurity Certificate – Play It Safe: Manage Security Risks
-- **Issued:** October 20, 2026  
-- **Issuer:** Google (via Coursera)  
-- **Credential ID:** URKZNRDXFMC5  
-- **Verify:** [https://coursera.org/verify/URKZNRDXFMC5](https://coursera.org/verify/URKZNRDXFMC5)  
-- **Description:** Focuses on risk management, security frameworks, controls, and practical approaches to identifying and mitigating security risks.
+| | |
+|---|---|
+| **Issued** | October 20, 2026 |
+| **Issuer** | Google (via Coursera) |
+| **Credential ID** | `URKZNRDXFMC5` |
+| **Verify** | [View Certificate](https://coursera.org/verify/URKZNRDXFMC5) |
+
+> Focuses on risk management, security frameworks, controls, and practical approaches to identifying and mitigating security risks.
 
 ---
 
-## Portfolio Project 1: ICMP Flood Denial-of-Service Incident Response
+## 🚨 Portfolio Project 1: ICMP Flood DoS Incident Response
 
-**Role:** Cybersecurity Analyst  
-**Organization Type:** Multimedia / Digital Services Company (Web Design, Graphic Design, Social Media Marketing)  
-**Frameworks Applied:** NIST Cybersecurity Framework (CSF)
+| | |
+|---|---|
+| **Role** | Cybersecurity Analyst |
+| **Organization** | Multimedia / Digital Services Company |
+| **Framework** | NIST Cybersecurity Framework (CSF) |
 
 ### Summary
-The organization experienced a volumetric DoS attack via an ICMP echo-request (ping) flood that entered through an unconfigured firewall. Internal network services were unavailable for approximately two hours. The incident response team contained the attack by blocking inbound ICMP, isolating non-critical services, and restoring critical services. Post-incident actions included implementing rate limiting, source IP verification (anti-spoofing), network monitoring, and IDS/IPS filtering.
+Volumetric DoS attack via an ICMP echo-request flood entered through an unconfigured firewall, making internal services unavailable for ~2 hours. Contained by blocking inbound ICMP, isolating non-critical services, and restoring critical ones. Follow-up actions included rate limiting, anti-spoofing, monitoring, and IDS/IPS filtering.
 
-### Attack Type & Impact
-- **Attack:** Volumetric ICMP flood (ping flood)
-- **Vector:** Unrestricted inbound ICMP on the perimeter firewall
-- **Duration:** Approximately 2 hours
-- **Impact:** Loss of availability to internal systems and client-facing services. No evidence of data compromise or unauthorized access.
+### Attack Details
+- **Type:** Volumetric ICMP flood
+- **Vector:** Unrestricted inbound ICMP on perimeter firewall
+- **Impact:** Availability loss (no data compromise)
 
 ### NIST CSF Analysis
 
-| Function   | Gap Identified | Improvement Actions |
-|------------|----------------|---------------------|
-| **Identify** | Unconfigured firewall and no prior risk assessment of ICMP exposure | Regular configuration audits, asset inventory, and risk assessments focused on DoS vectors |
-| **Protect**  | Missing default-deny rules and rate limiting | Enforce least-privilege firewall policies, ICMP rate limiting, anti-spoofing, change management, and staff training |
-| **Detect**   | Detection was reactive (noticed after services failed) | Continuous monitoring with traffic baselines, IDS/IPS rules for high-volume ICMP, centralized alerting, and periodic detection testing |
-| **Respond**  | Containment worked but process was informal | Formal DoS playbook, defined roles, structured post-incident reviews, and tabletop exercises |
-| **Recover**  | Critical services restored in ~2 hours | Tested recovery procedures, post-restoration integrity checks, stakeholder communication, and lessons learned fed back into controls |
+| Function | Gap Identified | Improvement Actions |
+|----------|----------------|---------------------|
+| **Identify** | Unconfigured firewall; no prior ICMP risk assessment | Regular configuration audits, asset inventory, DoS-focused risk assessments |
+| **Protect** | Missing default-deny & rate limiting | Least-privilege rules, ICMP rate limiting, anti-spoofing, change management |
+| **Detect** | Reactive detection only | Traffic baselines, IDS/IPS for high-volume ICMP, centralized alerting |
+| **Respond** | Informal process | Formal DoS playbook, defined roles, post-incident reviews, tabletop exercises |
+| **Recover** | Services restored in ~2 hours | Tested recovery procedures, integrity checks, lessons learned feedback loop |
 
 ### Key Recommendations
-- Apply defense-in-depth: perimeter controls + monitoring + process.
-- Formalize incident response and recovery steps to reduce future impact.
-- Conduct quarterly firewall configuration audits to prevent similar gaps.
+- Apply defense-in-depth (perimeter controls + monitoring + process)
+- Formalize incident response and recovery
+- Conduct quarterly firewall configuration audits
 
 ---
 
-## Portfolio Project 2: Network Protocols & Common Attacks Reference Sheet
+## 🔌 Portfolio Project 2: Network Protocols & Common Attacks
 
-**Purpose:** Quick reference demonstrating foundational knowledge of network protocols, attack vectors, and detection/prevention methods.
+Quick reference demonstrating knowledge of protocols, attack vectors, and defenses.
 
 ### Common Network Protocols
 
-| Protocol | Layer (TCP/IP) | Port(s)     | Purpose                              | Security Notes                                      |
-|----------|----------------|-------------|--------------------------------------|-----------------------------------------------------|
-| ICMP     | Internet       | N/A         | Error reporting, diagnostics (ping)  | Common DoS vector. Rate-limit or restrict.          |
-| TCP      | Transport      | Various     | Reliable connection-oriented transfer| Vulnerable to SYN floods targeting the handshake.   |
-| UDP      | Transport      | Various     | Fast, connectionless transfer        | Used by DNS; can be abused in amplification attacks.|
-| DNS      | Application    | 53 (UDP/TCP)| Resolves domain names to IP addresses| Critical service; failures often appear as "port unreachable." |
-| HTTP     | Application    | 80          | Unencrypted web traffic              | Insecure; migrate to HTTPS.                         |
-| HTTPS    | Application    | 443         | Encrypted web traffic (TLS)          | Preferred for protecting data in transit.           |
-| SSH      | Application    | 22          | Secure remote access                 | Replaces Telnet; prefer key-based authentication.   |
+| Protocol | Layer | Port(s) | Purpose | Security Notes |
+|----------|-------|---------|---------|----------------|
+| ICMP | Internet | N/A | Diagnostics (ping) | Common DoS vector — rate-limit or restrict |
+| TCP | Transport | Various | Reliable connections | Vulnerable to SYN floods |
+| UDP | Transport | Various | Fast, connectionless | DNS / amplification risks |
+| DNS | Application | 53 | Name resolution | Critical service |
+| HTTPS | Application | 443 | Encrypted web | Preferred over HTTP |
+| SSH | Application | 22 | Secure remote access | Prefer key-based auth |
 
-### Common Network Attacks
+### Common Attacks & Defenses
 
-| Attack          | Type              | How It Works                                      | Key Defenses                                      |
-|-----------------|-------------------|---------------------------------------------------|---------------------------------------------------|
-| ICMP Flood      | Volumetric DoS    | Flood of ping packets saturates bandwidth/CPU     | Rate limiting, anti-spoofing, default-deny rules  |
-| SYN Flood       | DoS               | Incomplete TCP handshakes exhaust server resources| SYN cookies, rate limiting, firewall rules        |
-| Smurf Attack    | DoS (amplified)   | Spoofed ICMP sent to broadcast address            | Disable directed broadcasts, anti-spoofing        |
-| On-path (MitM)  | Interception      | Attacker sits between parties and intercepts data | Encryption (TLS)                                  |
-| IP Spoofing     | Spoofing          | Forged source IP to impersonate trusted systems   | Ingress filtering, anti-spoofing on firewalls     |
+| Attack | Type | Key Defenses |
+|--------|------|--------------|
+| ICMP Flood | Volumetric DoS | Rate limiting, anti-spoofing, default-deny |
+| SYN Flood | DoS | SYN cookies, rate limiting, firewall rules |
+| Smurf Attack | Amplified DoS | Disable directed broadcasts, anti-spoofing |
+| On-path (MitM) | Interception | Encryption (TLS) |
+| IP Spoofing | Spoofing | Ingress filtering, anti-spoofing |
 
-### Detection & Monitoring Tools
-- **Packet analyzers** (tcpdump, Wireshark): Inspect traffic for floods or failed connections.
-- **IDS/IPS**: Signature and anomaly detection for volumetric attacks.
-- **SIEM**: Correlate logs from firewalls, IDS/IPS, and network devices.
-- **Flow logs** (NetFlow): Track volume and sources without full packet capture.
-- **Firewall logs**: Confirm rule effectiveness and blocked traffic.
+### Detection Tools
+- Packet analyzers (tcpdump, Wireshark)
+- IDS/IPS for signature & anomaly detection
+- SIEM for log correlation
+- Flow logs (NetFlow)
+- Firewall logs
 
 ---
 
 ## Summary
-This portfolio demonstrates practical application of cybersecurity fundamentals, including incident response using the NIST CSF, understanding of network protocols and common attacks, and completion of core Google Cybersecurity Certificate courses. The projects focus on real-world scenarios relevant to junior SOC, network security, and risk management roles.
+
+This portfolio demonstrates practical application of cybersecurity fundamentals through:
+- Completed Google Cybersecurity Certificate courses
+- Real-world incident response analysis using the NIST CSF
+- Solid understanding of network protocols and common attack vectors
+
+Relevant for junior SOC, network security, and risk management roles.
